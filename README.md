@@ -243,3 +243,10 @@ O uso do NotebookLM permitiu não apenas aprender o conteúdo, mas desenvolver h
 Este repositório representa um caderno temático desenvolvido com apoio de Inteligência Artificial, demonstrando a aplicação prática de IA no aprendizado.
 
 ---
+
+## 🔗 NotebookLM (Fonte do Projeto)
+
+Todo o processo de aprendizagem, incluindo curadoria de fontes, testes de prompts e análises críticas, foi realizado no NotebookLM.
+
+🔍 Acesse o material completo:
+👉 [Clique aqui para visualizar o Notebook][(https://notebooklm.google.com/notebook/9a289276-d301-44f5-a82c-55a26a735c3a)]
