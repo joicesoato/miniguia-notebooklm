@@ -189,7 +189,7 @@ Informação deve ser entendida como **mensagem**
 
 - Desinformação  
 - Excesso de informação  
-- Privacidade  
+- Segurança
 - Dependência tecnológica  
 - Autonomia de sistemas de IA  
 
